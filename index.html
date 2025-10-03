@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <h1>Temperature Converter</h1>
+        
+        <div class="input">
+            <label for="tempInput">Enter Temperature</label>
+            <input type="number" id="tempInput">
+        </div>
+        
+        <div class="radio">
+            <label>
+                <input type="radio" name="conversionType" value="cToF" id="cToF">
+                Celsius to Fahrenheit <br>
+            </label>
+            <label>
+                <input type="radio" name="conversionType" value="fToC" id="fToC">
+                Fahrenheit to Celsius <br>
+            </label>
+        </div>
+        
+        <button id="convertBtn" onclick="convert()">CONVERT</button>
+        
+        <p id="result"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+    </body>
+</html>

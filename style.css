@@ -1,0 +1,48 @@
+html, body{
+    height: 100%;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+    padding: 20px;
+    border: 0.15px solid black;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.input{
+    margin: 10px;
+}
+
+#tempInput{
+    height: 30px;
+    width: 120px;
+    border-radius: 5px;
+    outline: none;
+    border: 1px solid black;
+    text-align: center;
+}
+
+.radio{
+    margin: 10px;
+    padding: 10px;
+}
+
+#result{
+    font-size: 2em;
+}
+
+#convertBtn{
+    width: 200px;
+    height: 50px;
+    background-color: rgb(54, 54, 179);
+    color: white;
+    font-size: 20px;
+}
